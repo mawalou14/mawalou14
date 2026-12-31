@@ -1,123 +1,40 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=mawalou14.mawalou14&format=true" />
-
-<h1 align="center" >
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There+Welcome!+👋;I'm+mawalou14!" />
-  </a>
-</h1>
-
-<h3 align="center">A Pationate FullStack Developer From Cameroon</h3>
-
-<br/>
-
 <div align="center">
-  
-  🔭 **Angular** Skilled and
-  🔭 **NestJs** Developper.
-  🌱 I'm currently learning **Flutter**
-  
-  💬 Ask me about **Angular, Nestjs, Postgres Database, ... or anything**
 
-  ⚡ I also build beautifull **HTML, CSS Templates**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:DD0031,100:6DB33F&height=180&section=header&text=Mouhamadou%20Awalou&fontSize=40&fontColor=ffffff&fontAlignY=38" width="100%" alt="Mouhamadou Awalou" />
 
-  ⚡ Fun fact **I'm so funny, Playing football, swimming, Video Gaming**  
-  
+**Full-stack developer · Angular + Spring Boot · .NET**
+
 </div>
 
-<div align="center">
-  <a href="mailto:mohamadou.awalou@africaleadcorporation.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-  
-   <a href="https://github.com/mawalou14">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-   <a href="https://www.linkedin.com/in/mawalou14">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  
-   <a href="https://pin.it/2hQBuyo">
-    <img src="https://img.shields.io/badge/Pinterest-%23E60023.svg?&style=for-the badge&logo=Pinterest&logoColor=white"/>
-  </a>
-</div>
-<hr />
-<h2 align="center">⚒️ Languages - Frameworks - Tools ⚒️<h2>
-  <br />
-  <div align="center">
-    <a href="https://skillicons.dev">
-      <img align="center" src="https://skillicons.dev/icons?i=css,html,js,php,ts,bootstrap,angular,nestjs,nodejs,react,git,github,docker,figma,firebase,heroku,kubernetes,mongodb,mysql,netlify,nodejs,ps,postgres,postman,vscode,wordpress,androidstudio,githubactions&perline=8" />
-      <br/>
-      </a>
-  </div>
+## 👋 About me
 
-  <br/>
+I'm a full-stack developer from Cameroon with four years of experience. I build web apps that reduce repetitive work.
 
-  <hr />
-<div align="center">
-  <h2>🐍 My Contributions 🐍</h2>
+**How I work:** AI is part of my whole workflow. I review and test what I ship.
 
-  <br>
-  <img alt="snake eating my contributions" src="https://raw.githubusercontent.com/mawalou14/mawalou14/output/github-contribution-grid-snake.svg" />
+## 🚀 What I've built
 
-  <br/><br/><br/>
-</div>
+| Project (code private) | What it does | Stack |
+|---|---|---|
+| AssistUM | IT helpdesk: ticketing, intervention forms, PDF and Excel reports, French and English | Spring Boot, Angular, PostgreSQL, Docker |
+| Hotel booking | Booking site, guest area and back office with live updates | Angular, Spring Boot, PostgreSQL, WebSocket |
+| Stockroom | Inventory and sales management | Angular, Spring Boot |
 
-[![An image of @mawalou14's Holopin badges, which is a link to view their full Holopin profile](https://holopin.me/mawalou14)](https://holopin.io/@mawalou14)
+## 📂 Public code
 
-<!-- My Projects -->
-<h2 align="center">🚀 Featured Projects</h2>
-<div align="center">
-    <table>
-        <tr>
-            <td width="50%">
-                <h3 align="center">🔹 Todo Management API (.NET API 8)</h3>
-                <p align="center">
-                    <a href="https://github.com/mawalou14/TodoManagementApi" target="_blank">
-                        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mawalou14&repo=TodoManagementApi&theme=radical" alt="TodoManagementApi"/>
-                    </a>
-                </p>
-            </td>
-            <td width="50%">
-                <h3 align="center">🔹 Todo Management App (Angular 16)</h3>
-                <p align="center">
-                    <a href="https://github.com/mawalou14/TodoManagementApp" target="_blank">
-                        <img src="https://github-readme-stats.vercel.app/api/pin/?username=mawalou14&repo=TodoManagementApp&theme=radical" alt="TodoManagementApp"/>
-                    </a>
-                </p>
-            </td>
-        </tr>
-    </table>
-</div>
+- [TodoManagementApp](https://github.com/mawalou14/TodoManagementApp): Angular todo app with authentication and internationalization
+- [TodoManagementApi](https://github.com/mawalou14/TodoManagementApi): .NET todo API with token-based authentication
+- [EmployeeManagementAPI](https://github.com/mawalou14/EmployeeManagementAPI): .NET employee management with JWT and roles
+- [ems-api](https://github.com/mawalou14/ems-api): Spring Boot employee CRUD API
 
-<br/>
+## 🛠️ Tech stack
 
-<h2 align="center">⚡ Stats ⚡ </h2>
-<br>
-<div align="center">
-  <img width=390 src="https://streak-stats.demolab.com/?user=mawalou14&count_private=true&theme=radical&border_radius=10" alt="streak stats" />
-  
-  <img width=390 src="https://github-readme-stats.vercel.app/api?username=mawalou14&count_private=true&show_icons=true&theme=radical&rank_icon=github&border_radius=10" alt="Readme stats" />
-<!--   <img width=390 src="https://github-readme-stats.vercel.app/api?username=mawalou14&count_private=true&count_public=true&count_all=true&show_icons=true&theme=radical&rank_icon=github&border_radius=10" alt="readme stats" /> -->
-  <br/>
-  <img width=325 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mawalou14&langs_count=8&layout=compact&theme=radical&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
+<img src="https://skillicons.dev/icons?i=angular,ts,tailwind,java,spring,dotnet,cs,postgres,docker,git" alt="Angular, TypeScript, Tailwind CSS, Java, Spring, .NET, C#, PostgreSQL, Docker, Git" />
 
-<br/>
-<br/>
+## 🌱 Currently learning
 
-<hr/>
+Data structures, algorithms and system design: scaling, caching, databases and distributed systems.
 
-<h3 align="center">
-  <a href="https://git.io/typing-svg">
-   <img src="https://readme-typing-svg.demolab.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Thanks+For+Visiting!+👋;I'm+always+Down+To+Collab+:)" />
-  </a>
-</h3>
-<br/>
+## 📫 Connect
 
-
-
-
-
-
-
-  
+[LinkedIn](https://www.linkedin.com/in/mawalou14) · [Instagram](https://www.instagram.com/muhammad.auwwal.dev)
