@@ -37,4 +37,4 @@ Data structures, algorithms and system design: scaling, caching, databases and d
 
 ## 📫 Connect
 
-[LinkedIn](https://www.linkedin.com/in/mawalou14) · [Instagram](https://www.instagram.com/muhammad.auwwal.dev)
+[Portfolio](https://mawalou14.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mawalou14) · [Instagram](https://www.instagram.com/muhammad.auwwal.dev)
